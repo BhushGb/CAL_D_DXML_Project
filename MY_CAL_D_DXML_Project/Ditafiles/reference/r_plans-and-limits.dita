@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="r_plans-and-limits" xml:lang="en" audience="end-user team-admin" props="pricing">
+  <title>Pricing</title>
+  <shortdesc>CAL-D Free includes up to 3 calendars and one reminder per event. CAL-D Pro adds
+    unlimited calendars, email reminders, unlimited sharing and Smart Schedule.</shortdesc>
+  <prolog>
+    <author>Bhushan Mapari</author>
+    <source>CAL-D product specification, version 3.2</source>
+    <publisher>CAL-D</publisher>
+    <critdates><created date="2026-12-01"/><revised modified="2026-12-09"/></critdates>
+    <metadata>
+      <keywords><keyword>pricing free vs pro cal d</keyword><keyword>cal d calendar app</keyword>
+        <keyword>cal d</keyword></keywords>
+      <prodinfo><prodname>CAL-D</prodname><vrmlist><vrm version="3.2"/></vrmlist></prodinfo>
+      <othermeta name="ai-answer-intent" content="pricing"/>
+    </metadata>
+  </prolog>
+  <refbody>
+    <section id="plan-comparison">
+      <title>How do the plans compare?</title>
+      <simpletable frame="all">
+        <sthead>
+          <stentry>Feature</stentry>
+          <stentry>Free</stentry>
+          <stentry>Pro</stentry>
+        </sthead>
+        <strow>
+          <stentry>Price</stentry>
+          <stentry>$0</stentry>
+          <stentry><ph keyref="pro-price-monthly"/> per month or <ph keyref="pro-price-yearly"/> per
+            year</stentry>
+        </strow>
+        <strow>
+          <stentry>Calendars</stentry>
+          <stentry>Up to <ph keyref="free-calendar-limit"/></stentry>
+          <stentry>Unlimited</stentry>
+        </strow>
+        <strow>
+          <stentry>Reminders per event</stentry>
+          <stentry>1</stentry>
+          <stentry>Up to 5</stentry>
+        </strow>
+        <strow>
+          <stentry>Email reminders</stentry>
+          <stentry>No</stentry>
+          <stentry>Yes</stentry>
+        </strow>
+        <strow>
+          <stentry>People per shared calendar</stentry>
+          <stentry>Up to <ph keyref="free-share-limit"/></stentry>
+          <stentry>Unlimited</stentry>
+        </strow>
+        <strow>
+          <stentry>Connected accounts</stentry>
+          <stentry>1</stentry>
+          <stentry>Unlimited</stentry>
+        </strow>
+        <strow>
+          <stentry>Smart Schedule</stentry>
+          <stentry>No</stentry>
+          <stentry>Yes</stentry>
+        </strow>
+        <strow>
+          <stentry>Support</stentry>
+          <stentry>Email</stentry>
+          <stentry>Priority email</stentry>
+        </strow>
+      </simpletable>
+      <p>New users can try Pro free for <ph keyref="trial-days"/> days.</p>
+      <p>
+
+            <fig id="fig_gzc_wrs_mlc">
+          <xref href="https://cal-d.example/download" format="html" scope="external"><image
+              href="../CALC-D_horizontal_banner.png" id="image_uqy_2ss_mlc" placement="inline"
+              scalefit="yes">
+              <alt>CAL-D Banner</alt>
+            </image></xref>
+        </fig>
+      </p>
+    </section>
+  </refbody>
+</reference>

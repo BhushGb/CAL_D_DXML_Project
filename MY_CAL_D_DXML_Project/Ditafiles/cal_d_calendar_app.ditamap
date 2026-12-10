@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map collection-type="family">
+    <title>Cal-D Calendar App</title>
+    <topicref href="cal_d_0.dita"/>
+    <topicref href="introduction.dita"/>
+        <topicref href="reference/r_plans-and-limits.dita"/>
+        <topicref href="reference/r_system-requirements.dita"/>
+    <topicref href="installation.dita"/>
+    <topicref href="downloads.dita"/>
+    <topicref href="cal_d.dita"/>
+    <mapref href="cald-keys.ditamap" format="ditamap" processing-role="resource-only"/>
+    <mapref href="cald-subjectscheme.ditamap" format="ditamap" processing-role="resource-only"/>
+</map>

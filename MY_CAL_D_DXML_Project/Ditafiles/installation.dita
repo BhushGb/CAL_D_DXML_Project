@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="t_install-cald" xml:lang="en" audience="end-user" props="how-to">
+    <title>Getting Started</title>
+    <shortdesc>Install <keyword keyref="product-name"/> from Google Play, the App Store or the CAL-D download page, or open the web app in a browser. Setup takes about two minutes.</shortdesc>
+    <prolog>
+        <author>Bhushan Mapari</author>
+        <source>CAL-D product specification, version 3.2</source>
+        <publisher>CAL-D</publisher>
+        <critdates><created date="2026-12-01"/><revised modified="2026-12-09"/></critdates>
+        <metadata>
+            <keywords><keyword>install cal d</keyword>
+                <keyword>how to install cal d</keyword><keyword>CAL-D calendar app</keyword></keywords>
+            <prodinfo><prodname>CAL-D</prodname><vrmlist><vrm version="3.2"/></vrmlist></prodinfo>
+            <othermeta name="ai-answer-intent" content="how-to"/>
+        </metadata>
+    </prolog>
+    
+    
+    
+    <taskbody>
+        <prereq>Check that your device meets the <xref href="reference/r_system-requirements.dita"
+            />.</prereq>
+        <steps>
+            <step>
+                <cmd>Install <keyword keyref="product-name"/> for your device.</cmd>
+                <choices>
+                    <choice platform="android"><b>Android:</b> open Google Play, search for
+                            <userinput>CAL-D Calendar</userinput> and tap
+                            <uicontrol>Install</uicontrol>.</choice>
+                    <choice platform="ios"><b>iPhone and iPad:</b> open the App Store, search for
+                            <userinput>CAL-D Calendar</userinput> and tap
+                        <uicontrol>Get</uicontrol>.</choice>
+                    <choice platform="windows"><b>Windows: </b>download the installer from the <xref
+                            keyref="download-page"/> and run it.</choice>
+                    <choice platform="macos"><b>macOS: </b>download the disk image from the <xref
+                            keyref="download-page"/> and drag CAL-D to Applications.</choice>
+                    <choice platform="web"><b>Web:</b> open the <xref keyref="web-app"/> in a
+                        supported browser. No installation is needed.</choice>
+                </choices>
+            </step>
+            <step conkeyref="reuse-steps/step-open-app">
+                <cmd/>
+            </step>
+            <step>
+                <cmd>If you are new, tap <uicontrol>Create account</uicontrol>, enter your email address and a password, then enter the verification code sent to your email.</cmd>
+            </step>
+        </steps>
+        <result><p>CAL-D opens in Day view and shows today's schedule.</p></result>
+    </taskbody>
+</task>

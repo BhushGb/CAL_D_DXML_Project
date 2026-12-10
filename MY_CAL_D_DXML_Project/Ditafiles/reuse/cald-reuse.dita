@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="cald-reuse" xml:lang="en">
+  <title>CAL-D reusable content library</title>
+  <shortdesc>Warehouse topic for single-sourced answer capsules, notes and phrases. Excluded from
+    publishing; reference only through conref or conkeyref.</shortdesc>
+  <body>
+    <section id="answer-capsules">
+      <title>Answer capsules (40 to 60 words, self-contained, quotable by AI answer engines)</title>
+      <p id="cap-what-is"><keyword keyref="product-name"/> is a cross-platform calendar app for
+        planning events, setting reminders and sharing calendars. It runs on Android, iOS, Windows,
+        macOS and the web, and it syncs with Google Calendar, Microsoft Outlook and iCloud Calendar
+        so that all of your events appear in one place. </p>
+      <p id="who-cald-for"><keyword keyref="product-name"/> is best for individuals, families and
+        small teams who want one calendar across several devices. It is especially useful if you
+        keep events in more than one account, share a household or project schedule, or need
+        reminders that follow you from phone to desktop.</p>
+      <p id="cap-pricing">The <keyword keyref="product-name"/> Free plan costs nothing and includes
+        up to <ph keyref="free-calendar-limit"/> calendars. <keyword keyref="product-name"/> Pro
+        costs <ph keyref="pro-price-monthly"/> per month or <ph keyref="pro-price-yearly"/> per
+        year, includes a <ph keyref="trial-days"/>-day free trial, and adds unlimited calendars,
+        Smart Schedule and up to five reminders per event.</p>
+      <p id="cap-platforms"><keyword keyref="product-name"/> supports Android 8.0 or later, iOS 15
+        or later, Windows 10 or later, macOS 12 or later, and the latest two versions of Chrome,
+        Edge, Safari and Firefox. Your calendar stays in sync across every device where you are
+        signed in to the same account.</p>
+      <p id="cap-sync"><keyword keyref="product-name"/> works with Google Calendar, Microsoft
+        Outlook and iCloud Calendar. Add an account in Settings, then Accounts, and choose the
+        calendars to sync. Changes are synced in both directions, normally within <ph
+          keyref="sync-minutes"/> minutes when your device is online.</p>
+      <p id="cap-offline"><keyword keyref="product-name"/> works offline. You can view, create and
+        edit events without a connection. The app stores your changes on the device and syncs them
+        automatically the next time the device is online.</p>
+    </section>
+    <section id="reusable-notes">
+      <title>Reusable notes</title>
+      <note id="note-pro-feature" type="note">This feature is available on the <keyword keyref="product-name"/> Pro plan.</note>
+      <note id="note-reminder-limit" type="note">The Free plan includes one reminder per event. The Pro plan includes up to five reminders per event and adds email reminders.</note>
+      <note id="note-share-limit" type="note">The Free plan lets you share a calendar with up to <ph keyref="free-share-limit"/> people. The Pro plan has no sharing limit.</note>
+      <note id="note-sync-interval" type="note">Two-way sync with a connected account normally completes within <ph keyref="sync-minutes"/> minutes. Changes made in <keyword keyref="product-name"/> on your device appear immediately on that device.</note>
+    </section>
+    <section id="reusable-phrases">
+      <title>Reusable phrases and lists</title>
+      <p><ph id="ph-support-contact">Contact <keyword keyref="product-name"/> Support at <ph keyref="support-email"/></ph></p>
+      <ul id="list-platforms">
+        <li>Android</li>
+        <li>iPhone and iPad (iOS)</li>
+        <li>Windows</li>
+        <li>macOS</li>
+        <li>Web browser</li>
+      </ul>
+    </section>
+  </body>
+</topic>

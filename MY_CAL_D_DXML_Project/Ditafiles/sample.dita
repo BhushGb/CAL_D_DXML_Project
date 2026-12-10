@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="sample">
+    <title>Download</title>
+    <body>
+        <image href="CAL_D_Infographic.png" id="image_ihf_vct_mlc" placement="inline" scalefit="yes"
+            align="center" product="product2">
+            <alt>CAL-D Infographic</alt>
+        </image>
+    </body>
+</topic>

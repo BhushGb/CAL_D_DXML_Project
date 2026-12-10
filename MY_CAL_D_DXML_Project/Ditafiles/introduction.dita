@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE concept PUBLIC "-//OASIS//DTD DITA Concept//EN" "concept.dtd">
+<concept id="introduction">
+    
+    <title>CAL-D Overview</title>
+    <shortdesc>Welcome to the <keyword keyref="app-name"/> Mini User Guide. This guide provides
+        brief overview of CAL-D calendar app. The scope of documentation is limted to features,
+        pricing, system requirements, and installation.</shortdesc> 
+    
+    <prolog>
+        <author>Bhushan Mapari</author>
+        <source>CAL-D product specification, version 3.2</source>
+        <publisher>CAL-D</publisher>
+        <critdates><created date="2026-12-01"/><revised modified="2026-12-09"/></critdates>
+        <metadata>
+            <keywords><keyword>what is cal d</keyword><keyword>cal d calendar app</keyword>
+                <keyword>cal d</keyword></keywords>
+            <prodinfo><prodname>CAL-D</prodname><vrmlist><vrm version="3.2"/></vrmlist></prodinfo>
+            <othermeta name="ai-answer-intent" content="definition"/>
+        </metadata>
+    </prolog>
+    
+    
+    <conbody>
+        <section id="section_wl2_yyr_mlc">
+            <title>What is CAL-D?</title>
+            <p><keyword keyref="product-name"/> is abbreviation for calendar daily app. It is
+                designed to help user maintain their daily schedules all in one app.</p>
+            <p conkeyref="reuse/cap-what-is"/>
+            <p>Use it to: <ul id="ul_pcl_rzr_mlc">
+                    <li><b>Organize</b> your day.</li>
+                    <li><b>Plan</b> your events.</li>
+                    <li><b>Stay on Track </b>with your tasks and the people.</li>
+                </ul></p>
+            <fig id="fig_pfp_1zr_mlc">
+                <title>CAL-D Calendar App</title>
+                <image id="cal_d_h" href="CAL-D_Calendar_App.png" alt="CAL-D Calendar App" align="center"/>
+            </fig>
+        </section>
+        
+        <section>
+            <title>How is CAL-D different from a built-in phone calendar?</title>
+            <p>
+                <keyword keyref="app-name"/> has many unique features such as customized event
+                manager, themes, smart reminders, and notifications. It uses one account across
+                Android, iOS, Windows, macOS and the web, and it can show Google, Microsoft and
+                iCloud calendars together. It also adds per-person sharing permissions and, on Pro,
+                Smart Schedule. </p>
+        </section>
+        
+        <section id="who-is-it-for">
+            <title>Who can make the most of CAL-D?</title>
+            <p conkeyref="reuse/who-cald-for"/>
+        </section>
+        
+        <section id="plans">
+            <title>How much does CAL-D cost?</title>
+            <p conkeyref="reuse/cap-pricing"/>
+            <p>For a feature-by-feature comparison, see <xref
+                    href="reference/r_plans-and-limits.dita"/>.</p>
+        </section>
+        
+        
+        </conbody>
+</concept>

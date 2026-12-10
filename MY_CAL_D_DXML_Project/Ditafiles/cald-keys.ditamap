@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE map PUBLIC "-//OASIS//DTD DITA Map//EN" "map.dtd">
+<map id="cald-keys" xml:lang="en">
+  <title>CAL-D key definitions (single-source values)</title>
+  <!--my keydefs-->
+  <keydef keys="app-name"><topicmeta><keywords><keyword>CAL-D Calendar App</keyword></keywords></topicmeta></keydef>
+  <keydef keys="product-name"><topicmeta><keywords><keyword>CAL-D</keyword></keywords></topicmeta></keydef>
+  <keydef keys="product-version"><topicmeta><keywords><keyword>3.2</keyword></keywords></topicmeta></keydef>
+  <keydef keys="free-calendar-limit"><topicmeta><keywords><keyword>3</keyword></keywords></topicmeta></keydef>
+  <keydef keys="free-share-limit"><topicmeta><keywords><keyword>5</keyword></keywords></topicmeta></keydef>
+  <keydef keys="pro-price-monthly"><topicmeta><keywords><keyword>$4.99</keyword></keywords></topicmeta></keydef>
+  <keydef keys="pro-price-yearly"><topicmeta><keywords><keyword>$49</keyword></keywords></topicmeta></keydef>
+  <keydef keys="trial-days"><topicmeta><keywords><keyword>14</keyword></keywords></topicmeta></keydef>
+  <keydef keys="sync-minutes"><topicmeta><keywords><keyword>15</keyword></keywords></topicmeta></keydef>
+  <keydef keys="support-email">
+    <topicmeta>
+      <keywords>
+        <keyword>support@cal-d.example.</keyword>
+      </keywords>
+    </topicmeta>
+  </keydef>
+  <keydef keys="download-page" href="https://cal-d.example/download" scope="external" format="html"><topicmeta><linktext>CAL-D download page</linktext></topicmeta></keydef>
+  <keydef keys="web-app" href="https://app.cal-d.example" scope="external" format="html"><topicmeta><linktext>CAL-D web app</linktext></topicmeta></keydef>
+  <keydef keys="reuse" href="reuse/cald-reuse.dita"/>
+  <keydef keys="reuse-steps" href="reuse/cald-reuse-steps.dita"/>
+</map>

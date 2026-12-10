@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE subjectScheme PUBLIC "-//OASIS//DTD DITA Subject Scheme Map//EN" "subjectScheme.dtd">
+
+<subjectScheme id="cald-subjects" xml:lang="en">
+  <title>CAL-D controlled vocabulary</title>
+
+  <subjectdef keys="platform-values">
+    <topicmeta><navtitle>Platform</navtitle></topicmeta>
+    <subjectdef keys="mobile">
+      <topicmeta><navtitle>Mobile</navtitle></topicmeta>
+      <subjectdef keys="android"><topicmeta><navtitle>Android</navtitle></topicmeta></subjectdef>
+      <subjectdef keys="ios"><topicmeta><navtitle>iPhone and iPad (iOS)</navtitle></topicmeta></subjectdef>
+    </subjectdef>
+    <subjectdef keys="desktop">
+      <topicmeta><navtitle>Desktop</navtitle></topicmeta>
+      <subjectdef keys="windows"><topicmeta><navtitle>Windows</navtitle></topicmeta></subjectdef>
+      <subjectdef keys="macos"><topicmeta><navtitle>macOS</navtitle></topicmeta></subjectdef>
+    </subjectdef>
+    <subjectdef keys="web"><topicmeta><navtitle>Web browser</navtitle></topicmeta></subjectdef>
+  </subjectdef>
+
+  <subjectdef keys="audience-values">
+    <topicmeta><navtitle>Audience</navtitle></topicmeta>
+    <subjectdef keys="end-user"><topicmeta><navtitle>End user</navtitle></topicmeta></subjectdef>
+    <subjectdef keys="team-admin"><topicmeta><navtitle>Team administrator</navtitle></topicmeta></subjectdef>
+  </subjectdef>
+
+  <subjectdef keys="intent-values">
+    <topicmeta><navtitle>Answer intent (what question the topic answers)</navtitle></topicmeta>
+    <subjectdef keys="definition"/>
+    <subjectdef keys="how-to"/>
+    <subjectdef keys="specification"/>
+    <subjectdef keys="pricing"/>
+    <subjectdef keys="troubleshooting-intent"/>
+    <subjectdef keys="trust"/>
+    <subjectdef keys="faq-intent"/>
+  </subjectdef>
+
+  <enumerationdef>
+    <attributedef name="platform"/>
+    <subjectdef keyref="platform-values"/>
+  </enumerationdef>
+  <enumerationdef>
+    <attributedef name="audience"/>
+    <subjectdef keyref="audience-values"/>
+  </enumerationdef>
+  <enumerationdef>
+    <attributedef name="props"/>
+    <subjectdef keyref="intent-values"/>
+  </enumerationdef>
+</subjectScheme>

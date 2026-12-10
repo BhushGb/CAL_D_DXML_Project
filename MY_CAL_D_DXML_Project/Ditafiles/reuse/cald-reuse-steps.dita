@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE task PUBLIC "-//OASIS//DTD DITA Task//EN" "task.dtd">
+<task id="cald-reuse-steps" xml:lang="en">
+  <title>CAL-D reusable steps</title>
+  <shortdesc>Warehouse task holding steps that appear in more than one procedure. Excluded from
+    publishing.</shortdesc>
+  <taskbody>
+    <steps>
+      <step id="step-open-app"><cmd>Open the <keyword keyref="product-name"/> app and sign in.</cmd></step>
+      <step id="step-open-settings"><cmd>Open <uicontrol>Settings</uicontrol> from your profile picture.</cmd></step>
+      <step id="step-tap-new"><cmd>Tap the plus button (<uicontrol>+</uicontrol>).</cmd></step>
+      <step id="step-save"><cmd>Tap <uicontrol>Save</uicontrol>.</cmd></step>
+    </steps>
+  </taskbody>
+</task>

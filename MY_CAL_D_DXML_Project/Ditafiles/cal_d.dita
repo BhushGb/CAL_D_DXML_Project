@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="cal_d">
+    <title>Contact Us </title>
+    <body>
+        <p><ph conkeyref="reuse/ph-support-contact">...</ph></p>
+        <image href="CAL_D_Infographic.png" id="image_ihf_vct_mlc" placement="break" scalefit="yes"
+            align="center" product="product2">
+            <alt>CAL-D Infographic</alt>
+        </image>
+        <fig id="fig_rtk_tms_mlc">
+            <p>
+                <imagemap id="imagemap_cpb_1ns_mlc">
+                    <image href="Download%20Options%20-%20CAL-D%20Calendar%20App.png"
+                        id="image_stk_tms_mlc" alt="Download CAL-D" align="center"
+                        product="product2">
+                        <alt>Download Options - CAL-D Calendar App</alt>
+                    </image>
+                    <area>
+                        <shape>rect</shape>
+                        <coords>10, 160, 109, 204</coords>
+                        <xref href="googleplay%20link%20example" format="html" scope="external"
+                            >CAL-D on Android (Google Play)</xref>
+                    </area>
+                    <area>
+                        <shape>rect</shape>
+                        <coords>127, 156, 228, 206</coords>
+                        <xref href="ios%20appstore%20link%20example" format="html" scope="external"
+                            >CAL-D on iOS (App Store)</xref>
+                    </area>
+                    <area>
+                        <shape>rect</shape>
+                        <coords>249, 153, 363, 208</coords>
+                        <xref href="windows%20downloader%20link%20example" format="html"
+                            scope="external">CAL-D on Windows</xref>
+                    </area>
+                    <area>
+                        <shape>rect</shape>
+                        <coords>381, 156, 499, 208</coords>
+                        <xref href="https://cal-d.example/download" format="html" scope="external"
+                            >CAL-D Official Web Version</xref>
+                    </area>
+                </imagemap>
+            </p>
+        </fig>
+      
+    </body>
+</topic>

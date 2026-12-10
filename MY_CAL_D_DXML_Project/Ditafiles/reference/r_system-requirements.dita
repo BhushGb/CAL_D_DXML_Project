@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE reference PUBLIC "-//OASIS//DTD DITA Reference//EN" "reference.dtd">
+<reference id="r_system-requirements" xml:lang="en" audience="end-user" props="specification">
+  <title>System Requirements</title>
+  <shortdesc><keyword keyref="product-name"/> requires Android 8.0 or later, iOS 15 or later, Windows 10 (64-bit) or later, macOS 12 or later, or a current web browser.</shortdesc>
+  <prolog>
+    <author>Bhushan Mapari</author>
+    <source>CAL-D product specification, version 3.2</source>
+    <publisher>CAL-D</publisher>
+    <critdates><created date="2026-12-01"/><revised modified="2026-12-09"/></critdates>
+    <metadata>
+      <keywords><keyword>system requirements cal d</keyword><keyword>cal d calendar app</keyword>
+        <keyword>cal d</keyword></keywords>
+      <prodinfo><prodname>CAL-D</prodname><vrmlist><vrm version="3.2"/></vrmlist></prodinfo>
+      <othermeta name="ai-answer-intent" content="specification"/>
+    </metadata>
+  </prolog>
+  <refbody>
+    <section id="supported-platforms">
+      <title>Which platforms and versions are supported?</title>
+      <simpletable frame="all">
+        <sthead>
+          <stentry>Platform</stentry>
+          <stentry>Minimum version</stentry>
+          <stentry>Notes</stentry>
+        </sthead>
+        <strow platform="android">
+          <stentry>Android</stentry>
+          <stentry>Android 8.0</stentry>
+          <stentry>Phones and tablets</stentry>
+        </strow>
+        <strow platform="ios">
+          <stentry>iPhone and iPad</stentry>
+          <stentry>iOS 15</stentry>
+          <stentry>Universal app</stentry>
+        </strow>
+        <strow platform="windows">
+          <stentry>Windows</stentry>
+          <stentry>Windows 10 (64-bit)</stentry>
+          <stentry>Installer from the download page</stentry>
+        </strow>
+        <strow platform="macos">
+          <stentry>macOS</stentry>
+          <stentry>macOS 12</stentry>
+          <stentry>Disk image from the download page</stentry>
+        </strow>
+        <strow platform="web">
+          <stentry>Web browser</stentry>
+          <stentry>Latest two versions</stentry>
+          <stentry>Chrome, Edge, Safari, Firefox</stentry>
+        </strow>
+      </simpletable>
+    </section>
+    <section id="other-requirements">
+      <title>Does CAL-D need an internet connection?</title>
+      <p conref="../reuse/cald-reuse.dita#cald-reuse/cap-offline"/>
+ 
+    </section>
+  </refbody>
+</reference>
