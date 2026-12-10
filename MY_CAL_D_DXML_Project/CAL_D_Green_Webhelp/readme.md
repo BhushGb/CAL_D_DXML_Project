@@ -7,7 +7,7 @@ This repository contains a sample DITA XML documentation project that demonstrat
 
 ##  View Project Files and Output
 
-- **View WebHelp** : Visit [*CAL-D Green (Tree) Webhelp-Responsive*] (https://htmlpreview.github.io/?https://github.com/BhushGb/CAL_D_DXML_Project/blob/main/MY_CAL_D_DXML_Project/CAL_D_Green_Webhelp/Green (Tree)%20 webhelp-responsive/index.html) to explore the documentation.
+- **View WebHelp** : Visit [*CAL-D Green (Tree) Webhelp-Responsive*] (https://htmlpreview.github.io/?https://github.com/BhushGb/CAL_D_DXML_Project/blob/main/MY_CAL_D_DXML_Project/CAL_D_Green_Webhelp/CAL_D_Green_WebHelp_Files/index.html) to explore the documentation.
 
 - The responsive webhelp source files are shared in CAL_D_Green_WebHelp, you can explore it.
 
