@@ -6,9 +6,9 @@ This repository showcases my hands-on experience with DITA XML and structured te
 
 ##  View Project Files and Output
 
-- **View WebHelp** : Visit [*CAL-D Blue (Tree) Webhelp-Responsive*] (https://htmlpreview.github.io/?https://github.com/BhushGb/CAL_D_DXML_Project/blob/main/MY_CAL_D_DXML_Project/CAL_D_Blue_Webhelp/index.html) to explore the documentation.
+- **View WebHelp** : Visit [*CAL-D Blue (Tree) Webhelp-Responsive*] (https://bhushgb.github.io/CAL_D_DXML_Project/) to explore the documentation.
 
-- **View PDF** : Check **pdf_cal_d_calendar_app_guide.pdf** file in the MY_CAL_D_DXML_Project Repository or Visit  *[pdf_cal_d_calendar_app_guide.pdf]* (https://github.com/BhushGb/CAL_D_DXML_Project/blob/main/MY_CAL_D_DXML_Project/pdf_cal_d_calendar_app_guide.pdf) to explore the documentation.
+- **View PDF** : Check *pdf_cal_d_calendar_app_guide.pdf* file in the pdf_guide folder or visit  *[pdf_cal_d_calendar_app_guide.pdf]* (https://github.com/BhushGb/CAL_D_DXML_Project/blob/main/pdf_guide/pdf_cal_d_calendar_app_guide.pdf) to explore the documentation.
 
 - DITA XML project files and the responsive webhelp source files are shared in MY_CAL_D_DXML_Project Repository, you can explore it.
 
